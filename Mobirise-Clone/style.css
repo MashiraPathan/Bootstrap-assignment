@@ -1,0 +1,129 @@
+.create, .products, .team, .view-in-action, button, form {
+    background-color: #a8d741;
+}
+
+.create {
+    padding: 150px 0;
+}
+
+.fa-chevron-right {
+    height: 30px;
+    width: 30px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50%;
+    color: #a8d741;
+    transition: 0.5s;
+}
+
+h2 span {
+    font-size: 4rem;
+}
+
+.card h3 {
+    font-size: 3.2rem;
+}
+
+.white:hover {
+    background-color: #a8d741 !important;
+}
+
+.create button {
+    border: 2px solid #fff;
+}
+
+.create button:hover {
+    background-color: #fff !important;
+    border: 2px solid #111;
+    color: #111 !important;
+}
+
+hr {
+    height: 2px;
+    width: 100%;
+    background-color: #111;
+}
+
+.cards .card {
+    width: 580px;
+    transition: 0.5s;
+}
+
+p.font-size {
+    line-height: 40px;
+}
+
+.feature i, .fa-youtube {
+    color: #a8d741;
+    font-size: 4.5rem;
+}
+
+.product, .team-member, .partner {
+    width: 380px;
+    transition: 0.5s;
+}
+
+.product img, .team-member img {
+    height: 270px;
+}
+
+.r1, .review, .contact-card {
+    transition: 0.5s;
+}
+
+.r1:hover, .card:hover, .partner:hover, .product:hover, .team-member:hover, .review:hover, .contact-card:hover {
+    transform: rotate(-2deg) scale(1.03);
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.5);
+}
+
+.col1 {
+    width: 40%;
+}
+
+button {
+    width: fit-content;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+}
+
+button:hover {
+    transform: rotate(4deg);
+    background-color: #fff;
+}
+
+button:hover .fa-chevron-right {
+    color: #fff;
+}
+
+.view-in-action .image {
+    background: url("https://mobirise.com/extensions/toolm5/t-shirt-design/assets/images/mbr-2.jpeg") center / cover;
+    height: 500px;
+}
+
+.view-in-action h4, .contact h4, .fa-envelope, .fa-mobile-screen-button {
+    font-size: 4rem;
+}
+
+.partner, .review, .contact-card {
+    background-color: #f4f2f2;
+}
+
+.partner img {
+    width: 140px;
+}
+
+.contact-card {
+    width: 48%;
+}
+
+form {
+    width: 60%;
+}
+
+.input-width {
+    width: 49%;
+}
+
+iframe {
+    height: 75vh;
+}

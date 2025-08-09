@@ -1,0 +1,23 @@
+:root {
+      --bs-primary: rgb(87, 87, 166);
+      --bs-secondary: rgb(179, 179, 179);
+    }
+    .text {
+      color: var(--bs-primary) !important;
+    }
+    .btn-primary {
+      background-color: var(--bs-primary) !important;
+      border-color: var(--bs-primary) !important;
+    }
+    .btn-secondary {
+      background-color: var(--bs-secondary) !important;
+      border-color: var(--bs-secondary) !important;
+    }
+    .alert-primary {
+      background-color: var(--bs-primary) !important;
+      color: white !important;
+    }
+    .alert-secondary {
+      background-color: var(--bs-secondary) !important;
+      color: white !important;
+    }

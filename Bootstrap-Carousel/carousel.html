@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <style>
+        .carousel-item {
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div id="portfolioCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://wallpapercave.com/wp/wp5994169.jpg" class="d-block w-100 object-fit-cover" alt="Portfolio item 1" width="100%" height="100%">
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.pexels.com/photos/18603450/pexels-photo-18603450/free-photo-of-bookstore-in-alley-in-town.jpeg?auto=compress&cs=tinysrgb&w=1200" class="d-block w-100 object-fit-cover" alt="Portfolio item 2" width="100%" height="100%">
+            </div>
+            <div class="carousel-item">
+                <img src="https://th.bing.com/th/id/R.407e0d8b7efdd610c9958daa1666f091?rik=631y5yvU%2bqrtsQ&riu=http%3a%2f%2f3.bp.blogspot.com%2f-QVWDtN_cdOE%2fUiWu0XY53XI%2fAAAAAAAAEyo%2fCAckQrhCvs4%2fs1600%2fBridge-Engineering1.jpg&ehk=zASlvaO1YkRi%2f8sm0Y5qOaodyoni3N%2b4Gqe6rhAU8l4%3d&risl=&pid=ImgRaw&r=0" class="d-block w-100 object-fit-cover" alt="Portfolio item 3" width="100%" height="100%">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#portfolioCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark"></span>
+        </button>
+    </div>
+</body>
+</html>
